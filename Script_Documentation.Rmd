@@ -1,0 +1,51 @@
+---
+title: "R Script Documentation: Synthetic Data Structure"
+author: "Madhavi Shah"
+output: html_document
+---
+
+> **AI Assistance Declaration:** I used Microsoft Copilot (GPT-6 reasoning model, 2026-12-18) for Markdown organization and R code display suggestions. Prompts used: see `AI_Appendix.md`. I verified the source structure by inspection; knitting and manual execution remain pending. All final calculations are done by myself (none are reported here). I am responsible for the accuracy and originality of this work.
+
+# Purpose
+This document explains the single script `analysis.R`, which constructs a tiny synthetic dataset and displays its structure. It is a documentation example rather than a statistical analysis.
+
+## Inputs
+The script has no external input files. Its four records are explicitly invented examples and do not represent real people or events.
+
+| Field | Type | Meaning |
+|:--|:--|:--|
+| `record_id` | Character | Synthetic record identifier |
+| `group` | Character | Synthetic category |
+| `sample_value` | Numeric | Invented example value |
+
+## Script Walkthrough
+The following is a **display-only** excerpt of the script. It is not executed when knitting this document.
+
+```{r script-example, eval=FALSE}
+synthetic_data <- data.frame(
+  record_id = c("S01", "S02", "S03", "S04"),
+  group = c("A", "B", "A", "B"),
+  sample_value = c(10, 12, 9, 15)
+)
+str(synthetic_data)
+```
+
+## Outputs
+Running the script in R creates `synthetic_data` in the script's environment and prints its structure to the console. The documentation does not provide or assert calculated results.
+
+## Execution
+In RStudio, open the repository folder and run:
+
+```{r run-instructions, eval=FALSE}
+source("analysis.R")
+```
+
+## Verification
+1. Manually run `analysis.R` in RStudio.
+2. Check that the column names and types match the input table.
+3. Independently inspect the four synthetic records.
+4. Perform a peer or self spot-check and record the outcome in `AI_Appendix.md`.
+5. Knit this document and inspect the resulting HTML.
+
+## Limitations
+The example is synthetic, tiny, and not suitable for statistical inference. No real-world claims are made.
